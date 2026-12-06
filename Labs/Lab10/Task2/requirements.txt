@@ -1,0 +1,3 @@
+cat << 'EOF' > Task2/requirements.txt
+flask
+EOF
