@@ -1,0 +1,12 @@
+cat << 'EOF' > Task3/compose.yaml
+services:
+  web:
+    build: .
+    ports:
+      - "8000:5000"
+    develop:
+      watch:
+        - action: sync
+          path: .
+          target: /code
+EOF
