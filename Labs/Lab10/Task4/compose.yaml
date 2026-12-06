@@ -1,0 +1,12 @@
+cat << 'EOF' > Task4/compose.yaml
+services:
+  web:
+    build: .
+    ports:
+      - "8000:5000"
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:alpine
+EOF
