@@ -1,0 +1,12 @@
+cat << 'EOF' > Task5/compose.yaml
+include:
+  - infra.yaml
+
+services:
+  web:
+    build: .
+    ports:
+      - "8000:5000"
+    depends_on:
+      - redis
+EOF
