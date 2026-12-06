@@ -1,0 +1,5 @@
+cat << 'EOF' > Task5/infra.yaml
+services:
+  redis:
+    image: redis:alpine
+EOF
