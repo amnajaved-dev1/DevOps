@@ -1,0 +1,4 @@
+cat << 'EOF' > Task5/requirements.txt
+flask
+redis
+EOF
